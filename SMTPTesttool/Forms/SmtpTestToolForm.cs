@@ -13,6 +13,14 @@ namespace SMTPTesttool
         public SmtpTestToolForm()
         {
             InitializeComponent();
+
+            using var iconStream = typeof(SmtpTestToolForm).Assembly
+                .GetManifestResourceStream("SMTPTesttool.app.ico");
+
+            if (iconStream is not null)
+            {
+                Icon = new Icon(iconStream);
+            }
         }
 
         private void SmtpTestToolForm_Load(object sender, EventArgs e)

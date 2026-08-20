@@ -1,4 +1,5 @@
 using Microsoft.Extensions.Configuration;
+using System.Reflection;
 
 namespace SMTPTesttool
 {
@@ -16,11 +17,17 @@ namespace SMTPTesttool
             // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
 
-            // Load configuration
-            var config = new ConfigurationBuilder()
-                .SetBasePath(AppContext.BaseDirectory)
-                .AddJsonFile("appsettings.json", optional: true, reloadOnChange: true)
-                .Build();
+            // Load embedded configuration
+            var configBuilder = new ConfigurationBuilder();
+            using var configStream = Assembly.GetExecutingAssembly()
+                .GetManifestResourceStream("SMTPTesttool.appsettings.json");
+
+            if (configStream is not null)
+            {
+                configBuilder.AddJsonStream(configStream);
+            }
+
+            var config = configBuilder.Build();
 
             SmtpSettings = config.GetSection("SmtpSettings").Get<SmtpSettings>() ?? new SmtpSettings();
 
