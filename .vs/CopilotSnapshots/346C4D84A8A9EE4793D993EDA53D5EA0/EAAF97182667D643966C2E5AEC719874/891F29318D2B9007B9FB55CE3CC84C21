@@ -1,0 +1,151 @@
+﻿using System.Net.Mail;
+
+namespace SMTPTesttool
+{
+    public partial class Form1 : Form
+    {
+        private SmtpMailService? _mailService;
+        private List<string> _selectedAttachments = new();
+
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+            _mailService = new SmtpMailService(Program.SmtpSettings);
+            SetupUI();
+        }
+
+        private void SetupUI()
+        {
+            this.Text = "SMTP Testtool";
+            this.Size = new Size(900, 750);
+            this.StartPosition = FormStartPosition.CenterScreen;
+            this.MaximizeBox = false;
+        }
+
+        private void BtnSend_Click(object sender, EventArgs e)
+        {
+            if (string.IsNullOrWhiteSpace(txtFrom.Text))
+            {
+                MessageBox.Show("Bitte geben Sie einen Absender an.", "Validierung", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            var toRecipients = GetRecipientsFromTextBox(txtTo.Text);
+            if (toRecipients.Count == 0)
+            {
+                MessageBox.Show("Bitte geben Sie mindestens einen Empfänger an.", "Validierung", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            if (string.IsNullOrWhiteSpace(txtSubject.Text))
+            {
+                MessageBox.Show("Bitte geben Sie einen Betreff an.", "Validierung", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            SendEmail(toRecipients);
+        }
+
+        private async void SendEmail(List<string> toRecipients)
+        {
+            try
+            {
+                btnSend.Enabled = false;
+                pnlProgress.Visible = true;
+
+                var ccRecipients = GetRecipientsFromTextBox(txtCC.Text);
+
+                await _mailService!.SendMailAsync(
+                    txtFrom.Text.Trim(),
+                    toRecipients,
+                    ccRecipients,
+                    txtSubject.Text.Trim(),
+                    txtBody.Text,
+                    _selectedAttachments
+                );
+
+                pnlProgress.Visible = false;
+                btnSend.Enabled = true;
+
+                MessageBox.Show("E-Mail erfolgreich versendet!", "Erfolg", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                ClearForm();
+            }
+            catch (Exception ex)
+            {
+                pnlProgress.Visible = false;
+                btnSend.Enabled = true;
+                MessageBox.Show($"Fehler beim Versenden: {ex.Message}", "Fehler", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private void BtnAddAttachment_Click(object sender, EventArgs e)
+        {
+            using (var openFileDialog = new OpenFileDialog())
+            {
+                openFileDialog.Title = "Anhang auswählen";
+                openFileDialog.Multiselect = true;
+
+                if (openFileDialog.ShowDialog() == DialogResult.OK)
+                {
+                    foreach (var fileName in openFileDialog.FileNames)
+                    {
+                        if (!_selectedAttachments.Contains(fileName))
+                        {
+                            _selectedAttachments.Add(fileName);
+                        }
+                    }
+
+                    UpdateAttachmentsList();
+                }
+            }
+        }
+
+        private void BtnRemoveAttachment_Click(object sender, EventArgs e)
+        {
+            if (lstAttachments.SelectedIndex >= 0)
+            {
+                var selected = lstAttachments.SelectedItem?.ToString() ?? "";
+                var fullPath = _selectedAttachments.FirstOrDefault(p => Path.GetFileName(p) == selected);
+
+                if (fullPath != null)
+                {
+                    _selectedAttachments.Remove(fullPath);
+                    UpdateAttachmentsList();
+                }
+            }
+        }
+
+        private void UpdateAttachmentsList()
+        {
+            lstAttachments.Items.Clear();
+            foreach (var attachment in _selectedAttachments)
+            {
+                lstAttachments.Items.Add(Path.GetFileName(attachment));
+            }
+        }
+
+        private List<string> GetRecipientsFromTextBox(string text)
+        {
+            return text
+                .Split(new[] { ';', ',' }, StringSplitOptions.RemoveEmptyEntries)
+                .Select(x => x.Trim())
+                .Where(x => !string.IsNullOrWhiteSpace(x))
+                .ToList();
+        }
+
+        private void ClearForm()
+        {
+            txtFrom.Clear();
+            txtTo.Clear();
+            txtCC.Clear();
+            txtSubject.Clear();
+            txtBody.Clear();
+            _selectedAttachments.Clear();
+            UpdateAttachmentsList();
+        }
+    }
+}

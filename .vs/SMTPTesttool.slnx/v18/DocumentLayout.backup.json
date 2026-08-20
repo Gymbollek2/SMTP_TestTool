@@ -1,0 +1,240 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BD8AA074-E21A-5F4D-2330-46B23115897A}|SMTPTesttool\\SMTPTesttool.csproj|c:\\users\\kaici\\source\\repos\\smtptesttool\\smtptesttool\\diagnosticsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD8AA074-E21A-5F4D-2330-46B23115897A}|SMTPTesttool\\SMTPTesttool.csproj|solutionrelative:smtptesttool\\diagnosticsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD8AA074-E21A-5F4D-2330-46B23115897A}|SMTPTesttool\\SMTPTesttool.csproj|c:\\users\\kaici\\source\\repos\\smtptesttool\\smtptesttool\\smtptesttoolform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD8AA074-E21A-5F4D-2330-46B23115897A}|SMTPTesttool\\SMTPTesttool.csproj|solutionrelative:smtptesttool\\smtptesttoolform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD8AA074-E21A-5F4D-2330-46B23115897A}|SMTPTesttool\\SMTPTesttool.csproj|c:\\users\\kaici\\source\\repos\\smtptesttool\\smtptesttool\\smtptesttoolform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD8AA074-E21A-5F4D-2330-46B23115897A}|SMTPTesttool\\SMTPTesttool.csproj|solutionrelative:smtptesttool\\smtptesttoolform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD8AA074-E21A-5F4D-2330-46B23115897A}|SMTPTesttool\\SMTPTesttool.csproj|c:\\users\\kaici\\source\\repos\\smtptesttool\\smtptesttool\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BD8AA074-E21A-5F4D-2330-46B23115897A}|SMTPTesttool\\SMTPTesttool.csproj|solutionrelative:smtptesttool\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D296AB06-D3B7-458E-BD17-526FA16087A5}|SMTPTesttool\\SMTPTesttool.csproj|C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\smtptesttool\\diagnosticsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D296AB06-D3B7-458E-BD17-526FA16087A5}|SMTPTesttool\\SMTPTesttool.csproj|solutionrelative:smtptesttool\\diagnosticsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD8AA074-E21A-5F4D-2330-46B23115897A}|SMTPTesttool\\SMTPTesttool.csproj|c:\\users\\kaici\\source\\repos\\smtptesttool\\smtptesttool\\smtptesttoolform.resx||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{BD8AA074-E21A-5F4D-2330-46B23115897A}|SMTPTesttool\\SMTPTesttool.csproj|solutionrelative:smtptesttool\\smtptesttoolform.resx||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD8AA074-E21A-5F4D-2330-46B23115897A}|SMTPTesttool\\SMTPTesttool.csproj|c:\\users\\kaici\\source\\repos\\smtptesttool\\smtptesttool\\smtptesttool.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BD8AA074-E21A-5F4D-2330-46B23115897A}|SMTPTesttool\\SMTPTesttool.csproj|solutionrelative:smtptesttool\\smtptesttool.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD8AA074-E21A-5F4D-2330-46B23115897A}|SMTPTesttool\\SMTPTesttool.csproj|c:\\users\\kaici\\source\\repos\\smtptesttool\\smtptesttool\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD8AA074-E21A-5F4D-2330-46B23115897A}|SMTPTesttool\\SMTPTesttool.csproj|solutionrelative:smtptesttool\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD8AA074-E21A-5F4D-2330-46B23115897A}|SMTPTesttool\\SMTPTesttool.csproj|c:\\users\\kaici\\source\\repos\\smtptesttool\\smtptesttool\\smtpconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD8AA074-E21A-5F4D-2330-46B23115897A}|SMTPTesttool\\SMTPTesttool.csproj|solutionrelative:smtptesttool\\smtpconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD8AA074-E21A-5F4D-2330-46B23115897A}|SMTPTesttool\\SMTPTesttool.csproj|c:\\users\\kaici\\source\\repos\\smtptesttool\\smtptesttool\\diagnosticsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD8AA074-E21A-5F4D-2330-46B23115897A}|SMTPTesttool\\SMTPTesttool.csproj|solutionrelative:smtptesttool\\diagnosticsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD8AA074-E21A-5F4D-2330-46B23115897A}|SMTPTesttool\\SMTPTesttool.csproj|c:\\users\\kaici\\source\\repos\\smtptesttool\\smtptesttool\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{BD8AA074-E21A-5F4D-2330-46B23115897A}|SMTPTesttool\\SMTPTesttool.csproj|solutionrelative:smtptesttool\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD8AA074-E21A-5F4D-2330-46B23115897A}|SMTPTesttool\\SMTPTesttool.csproj|c:\\users\\kaici\\source\\repos\\smtptesttool\\smtptesttool\\smtpmailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD8AA074-E21A-5F4D-2330-46B23115897A}|SMTPTesttool\\SMTPTesttool.csproj|solutionrelative:smtptesttool\\smtpmailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD8AA074-E21A-5F4D-2330-46B23115897A}|SMTPTesttool\\SMTPTesttool.csproj|c:\\users\\kaici\\source\\repos\\smtptesttool\\smtptesttool\\smtpdiagnostics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD8AA074-E21A-5F4D-2330-46B23115897A}|SMTPTesttool\\SMTPTesttool.csproj|solutionrelative:smtptesttool\\smtpdiagnostics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SmtpTestToolForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\SmtpTestToolForm.Designer.cs",
+              "RelativeDocumentMoniker": "SMTPTesttool\\SmtpTestToolForm.Designer.cs",
+              "ToolTip": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\SmtpTestToolForm.Designer.cs",
+              "RelativeToolTip": "SMTPTesttool\\SmtpTestToolForm.Designer.cs",
+              "ViewState": "AgIAAMcAAAAAAAAAAAAlwA4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T19:07:16.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SmtpTestToolForm.cs",
+              "DocumentMoniker": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\SmtpTestToolForm.cs",
+              "RelativeDocumentMoniker": "SMTPTesttool\\SmtpTestToolForm.cs",
+              "ToolTip": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\SmtpTestToolForm.cs",
+              "RelativeToolTip": "SMTPTesttool\\SmtpTestToolForm.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAmwPUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T19:07:16.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SMTPTesttool.csproj",
+              "DocumentMoniker": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\SMTPTesttool.csproj",
+              "RelativeDocumentMoniker": "SMTPTesttool\\SMTPTesttool.csproj",
+              "ToolTip": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\SMTPTesttool.csproj",
+              "RelativeToolTip": "SMTPTesttool\\SMTPTesttool.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-20T18:51:13.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\Program.cs",
+              "RelativeDocumentMoniker": "SMTPTesttool\\Program.cs",
+              "ToolTip": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\Program.cs",
+              "RelativeToolTip": "SMTPTesttool\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T18:50:25.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SmtpConfig.cs",
+              "DocumentMoniker": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\SmtpConfig.cs",
+              "RelativeDocumentMoniker": "SMTPTesttool\\SmtpConfig.cs",
+              "ToolTip": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\SmtpConfig.cs",
+              "RelativeToolTip": "SMTPTesttool\\SmtpConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T18:50:19.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\appsettings.json",
+              "RelativeDocumentMoniker": "SMTPTesttool\\appsettings.json",
+              "ToolTip": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\appsettings.json",
+              "RelativeToolTip": "SMTPTesttool\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-20T18:50:18.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DiagnosticsForm.cs",
+              "DocumentMoniker": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\DiagnosticsForm.cs",
+              "RelativeDocumentMoniker": "SMTPTesttool\\DiagnosticsForm.cs",
+              "ToolTip": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\DiagnosticsForm.cs",
+              "RelativeToolTip": "SMTPTesttool\\DiagnosticsForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T18:59:06.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DiagnosticsForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\DiagnosticsForm.Designer.cs",
+              "RelativeDocumentMoniker": "SMTPTesttool\\DiagnosticsForm.Designer.cs",
+              "ToolTip": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\DiagnosticsForm.Designer.cs",
+              "RelativeToolTip": "SMTPTesttool\\DiagnosticsForm.Designer.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAlwHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T18:59:17.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SmtpTestToolForm.resx",
+              "DocumentMoniker": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\SmtpTestToolForm.resx",
+              "RelativeDocumentMoniker": "SMTPTesttool\\SmtpTestToolForm.resx",
+              "ToolTip": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\SmtpTestToolForm.resx",
+              "RelativeToolTip": "SMTPTesttool\\SmtpTestToolForm.resx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-08-20T19:07:46.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\README.md",
+              "RelativeDocumentMoniker": "SMTPTesttool\\README.md",
+              "ToolTip": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\README.md",
+              "RelativeToolTip": "SMTPTesttool\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-08-20T19:04:55.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SmtpMailService.cs",
+              "DocumentMoniker": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\SmtpMailService.cs",
+              "RelativeDocumentMoniker": "SMTPTesttool\\SmtpMailService.cs",
+              "ToolTip": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\SmtpMailService.cs",
+              "RelativeToolTip": "SMTPTesttool\\SmtpMailService.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAlwFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T18:50:17.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SmtpDiagnostics.cs",
+              "DocumentMoniker": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\SmtpDiagnostics.cs",
+              "RelativeDocumentMoniker": "SMTPTesttool\\SmtpDiagnostics.cs",
+              "ToolTip": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\SmtpDiagnostics.cs",
+              "RelativeToolTip": "SMTPTesttool\\SmtpDiagnostics.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T18:58:58.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DiagnosticsForm.cs [Entwurf]",
+              "DocumentMoniker": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\DiagnosticsForm.cs",
+              "RelativeDocumentMoniker": "SMTPTesttool\\DiagnosticsForm.cs",
+              "ToolTip": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\DiagnosticsForm.cs [Entwurf]",
+              "RelativeToolTip": "SMTPTesttool\\DiagnosticsForm.cs [Entwurf]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T19:05:03.499Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

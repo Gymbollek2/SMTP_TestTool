@@ -1,0 +1,321 @@
+﻿namespace SMTPTesttool
+{
+    partial class Form1
+    {
+        /// <summary>
+        ///  Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        private Label lblFrom;
+        private TextBox txtFrom;
+        private Label lblTo;
+        private TextBox txtTo;
+        private Label lblCC;
+        private TextBox txtCC;
+        private Label lblSubject;
+        private TextBox txtSubject;
+        private Label lblBody;
+        private TextBox txtBody;
+        private Label lblAttachments;
+        private ListBox lstAttachments;
+        private Button btnAddAttachment;
+        private Button btnRemoveAttachment;
+        private Button btnSend;
+        private Button btnClear;
+        private Button btnDiagnostics;
+        private Panel pnlProgress;
+        private Label lblStatus;
+
+        /// <summary>
+        ///  Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        ///  Required method for Designer support - do not modify
+        ///  the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            lblFrom = new Label();
+            lblTo = new Label();
+            lblCC = new Label();
+            lblSubject = new Label();
+            lblBody = new Label();
+            lblAttachments = new Label();
+            txtFrom = new TextBox();
+            txtTo = new TextBox();
+            txtCC = new TextBox();
+            txtSubject = new TextBox();
+            txtBody = new TextBox();
+            lstAttachments = new ListBox();
+            btnAddAttachment = new Button();
+            btnRemoveAttachment = new Button();
+            btnSend = new Button();
+            btnClear = new Button();
+            btnDiagnostics = new Button();
+            pnlProgress = new Panel();
+            lblStatus = new Label();
+            pnlProgress.SuspendLayout();
+            SuspendLayout();
+            // 
+            // lblFrom
+            // 
+            lblFrom.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            lblFrom.Location = new Point(20, 20);
+            lblFrom.Name = "lblFrom";
+            lblFrom.Size = new Size(100, 20);
+            lblFrom.TabIndex = 0;
+            lblFrom.Text = "Absender (Von):";
+            // 
+            // lblTo
+            // 
+            lblTo.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            lblTo.Location = new Point(20, 85);
+            lblTo.Name = "lblTo";
+            lblTo.Size = new Size(400, 20);
+            lblTo.TabIndex = 2;
+            lblTo.Text = "Empfänger (An): (Semicolon oder Komma getrennt)";
+            lblTo.Click += lblTo_Click;
+            // 
+            // lblCC
+            // 
+            lblCC.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            lblCC.Location = new Point(450, 85);
+            lblCC.Name = "lblCC";
+            lblCC.Size = new Size(400, 20);
+            lblCC.TabIndex = 4;
+            lblCC.Text = "CC: (Semicolon oder Komma getrennt)";
+            // 
+            // lblSubject
+            // 
+            lblSubject.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            lblSubject.Location = new Point(20, 185);
+            lblSubject.Name = "lblSubject";
+            lblSubject.Size = new Size(100, 20);
+            lblSubject.TabIndex = 6;
+            lblSubject.Text = "Betreff:";
+            // 
+            // lblBody
+            // 
+            lblBody.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            lblBody.Location = new Point(20, 250);
+            lblBody.Name = "lblBody";
+            lblBody.Size = new Size(100, 20);
+            lblBody.TabIndex = 8;
+            lblBody.Text = "Nachricht:";
+            // 
+            // lblAttachments
+            // 
+            lblAttachments.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            lblAttachments.Location = new Point(20, 435);
+            lblAttachments.Name = "lblAttachments";
+            lblAttachments.Size = new Size(200, 20);
+            lblAttachments.TabIndex = 10;
+            lblAttachments.Text = "Anhänge:";
+            // 
+            // txtFrom
+            // 
+            txtFrom.Font = new Font("Segoe UI", 10F);
+            txtFrom.Location = new Point(20, 45);
+            txtFrom.Name = "txtFrom";
+            txtFrom.Size = new Size(400, 25);
+            txtFrom.TabIndex = 1;
+            // 
+            // txtTo
+            // 
+            txtTo.Font = new Font("Segoe UI", 10F);
+            txtTo.Location = new Point(20, 110);
+            txtTo.Multiline = true;
+            txtTo.Name = "txtTo";
+            txtTo.ScrollBars = ScrollBars.Vertical;
+            txtTo.Size = new Size(400, 60);
+            txtTo.TabIndex = 3;
+            // 
+            // txtCC
+            // 
+            txtCC.Font = new Font("Segoe UI", 10F);
+            txtCC.Location = new Point(450, 110);
+            txtCC.Multiline = true;
+            txtCC.Name = "txtCC";
+            txtCC.ScrollBars = ScrollBars.Vertical;
+            txtCC.Size = new Size(400, 60);
+            txtCC.TabIndex = 5;
+            // 
+            // txtSubject
+            // 
+            txtSubject.Font = new Font("Segoe UI", 10F);
+            txtSubject.Location = new Point(20, 210);
+            txtSubject.Name = "txtSubject";
+            txtSubject.Size = new Size(830, 25);
+            txtSubject.TabIndex = 7;
+            // 
+            // txtBody
+            // 
+            txtBody.Font = new Font("Segoe UI", 10F);
+            txtBody.Location = new Point(20, 275);
+            txtBody.Multiline = true;
+            txtBody.Name = "txtBody";
+            txtBody.ScrollBars = ScrollBars.Vertical;
+            txtBody.Size = new Size(830, 150);
+            txtBody.TabIndex = 9;
+            // 
+            // lstAttachments
+            // 
+            lstAttachments.Font = new Font("Segoe UI", 10F);
+            lstAttachments.Location = new Point(20, 460);
+            lstAttachments.Name = "lstAttachments";
+            lstAttachments.Size = new Size(600, 106);
+            lstAttachments.TabIndex = 11;
+            // 
+            // btnAddAttachment
+            // 
+            btnAddAttachment.BackColor = Color.FromArgb(70, 130, 180);
+            btnAddAttachment.Cursor = Cursors.Hand;
+            btnAddAttachment.FlatAppearance.BorderSize = 0;
+            btnAddAttachment.FlatStyle = FlatStyle.Flat;
+            btnAddAttachment.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            btnAddAttachment.ForeColor = Color.White;
+            btnAddAttachment.Location = new Point(630, 460);
+            btnAddAttachment.Name = "btnAddAttachment";
+            btnAddAttachment.Size = new Size(120, 35);
+            btnAddAttachment.TabIndex = 12;
+            btnAddAttachment.Text = "Anhang hinzufügen";
+            btnAddAttachment.UseVisualStyleBackColor = false;
+            btnAddAttachment.Click += BtnAddAttachment_Click;
+            // 
+            // btnRemoveAttachment
+            // 
+            btnRemoveAttachment.BackColor = Color.FromArgb(220, 20, 60);
+            btnRemoveAttachment.Cursor = Cursors.Hand;
+            btnRemoveAttachment.FlatAppearance.BorderSize = 0;
+            btnRemoveAttachment.FlatStyle = FlatStyle.Flat;
+            btnRemoveAttachment.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            btnRemoveAttachment.ForeColor = Color.White;
+            btnRemoveAttachment.Location = new Point(630, 505);
+            btnRemoveAttachment.Name = "btnRemoveAttachment";
+            btnRemoveAttachment.Size = new Size(120, 35);
+            btnRemoveAttachment.TabIndex = 13;
+            btnRemoveAttachment.Text = "Entfernen";
+            btnRemoveAttachment.UseVisualStyleBackColor = false;
+            btnRemoveAttachment.Click += BtnRemoveAttachment_Click;
+            // 
+            // btnSend
+            // 
+            btnSend.BackColor = Color.FromArgb(34, 139, 34);
+            btnSend.Cursor = Cursors.Hand;
+            btnSend.FlatAppearance.BorderSize = 0;
+            btnSend.FlatStyle = FlatStyle.Flat;
+            btnSend.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            btnSend.ForeColor = Color.White;
+            btnSend.Location = new Point(630, 545);
+            btnSend.Name = "btnSend";
+            btnSend.Size = new Size(220, 35);
+            btnSend.TabIndex = 14;
+            btnSend.Text = "E-Mail Senden";
+            btnSend.UseVisualStyleBackColor = false;
+            btnSend.Click += BtnSend_Click;
+            // 
+            // btnClear
+            // 
+            btnClear.BackColor = Color.FromArgb(100, 100, 100);
+            btnClear.Cursor = Cursors.Hand;
+            btnClear.FlatAppearance.BorderSize = 0;
+            btnClear.FlatStyle = FlatStyle.Flat;
+            btnClear.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            btnClear.ForeColor = Color.White;
+            btnClear.Location = new Point(20, 600);
+            btnClear.Name = "btnClear";
+            btnClear.Size = new Size(200, 35);
+            btnClear.TabIndex = 15;
+            btnClear.Text = "Formular löschen";
+            btnClear.UseVisualStyleBackColor = false;
+            btnClear.Click += BtnClear_Click;
+            // 
+            // btnDiagnostics
+            // 
+            btnDiagnostics.BackColor = Color.FromArgb(147, 112, 219);
+            btnDiagnostics.Cursor = Cursors.Hand;
+            btnDiagnostics.FlatAppearance.BorderSize = 0;
+            btnDiagnostics.FlatStyle = FlatStyle.Flat;
+            btnDiagnostics.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            btnDiagnostics.ForeColor = Color.White;
+            btnDiagnostics.Location = new Point(230, 600);
+            btnDiagnostics.Name = "btnDiagnostics";
+            btnDiagnostics.Size = new Size(200, 35);
+            btnDiagnostics.TabIndex = 16;
+            btnDiagnostics.Text = "Server Diagnose";
+            btnDiagnostics.UseVisualStyleBackColor = false;
+            btnDiagnostics.Click += BtnDiagnostics_Click;
+            // 
+            // pnlProgress
+            // 
+            pnlProgress.BackColor = Color.FromArgb(50, 50, 50);
+            pnlProgress.Controls.Add(lblStatus);
+            pnlProgress.Dock = DockStyle.Fill;
+            pnlProgress.Location = new Point(0, 0);
+            pnlProgress.Name = "pnlProgress";
+            pnlProgress.Size = new Size(900, 750);
+            pnlProgress.TabIndex = 17;
+            pnlProgress.Visible = false;
+            // 
+            // lblStatus
+            // 
+            lblStatus.Font = new Font("Segoe UI", 16F, FontStyle.Bold);
+            lblStatus.ForeColor = Color.White;
+            lblStatus.Location = new Point(0, 0);
+            lblStatus.Name = "lblStatus";
+            lblStatus.Size = new Size(900, 750);
+            lblStatus.TabIndex = 0;
+            lblStatus.Text = "E-Mail wird versendet...";
+            lblStatus.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.FromArgb(240, 240, 240);
+            ClientSize = new Size(900, 750);
+            Controls.Add(lblFrom);
+            Controls.Add(txtFrom);
+            Controls.Add(lblTo);
+            Controls.Add(txtTo);
+            Controls.Add(lblCC);
+            Controls.Add(txtCC);
+            Controls.Add(lblSubject);
+            Controls.Add(txtSubject);
+            Controls.Add(lblBody);
+            Controls.Add(txtBody);
+            Controls.Add(lblAttachments);
+            Controls.Add(lstAttachments);
+            Controls.Add(btnAddAttachment);
+            Controls.Add(btnRemoveAttachment);
+            Controls.Add(btnSend);
+            Controls.Add(btnClear);
+            Controls.Add(btnDiagnostics);
+            Controls.Add(pnlProgress);
+            MaximizeBox = false;
+            Name = "Form1";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "SMTP Testtool";
+            Load += Form1_Load;
+            pnlProgress.ResumeLayout(false);
+            ResumeLayout(false);
+            PerformLayout();
+        }
+
+        #endregion
+    }
+}
+
