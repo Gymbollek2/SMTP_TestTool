@@ -156,10 +156,29 @@ namespace SMTPTesttool
         private void UpdateAttachmentsList()
         {
             lstAttachments.Items.Clear();
+            long totalSizeInBytes = 0;
+
             foreach (var attachment in _selectedAttachments)
             {
                 lstAttachments.Items.Add(Path.GetFileName(attachment));
+
+                if (File.Exists(attachment))
+                {
+                    totalSizeInBytes += new FileInfo(attachment).Length;
+                }
             }
+
+            lblAttachments.Text = $"Anhänge: (Gesamtgröße: {FormatFileSize(totalSizeInBytes)})";
+        }
+
+        private static string FormatFileSize(long sizeInBytes)
+        {
+            const double bytesPerMegabyte = 1024d * 1024d;
+            const double bytesPerGigabyte = bytesPerMegabyte * 1024d;
+
+            return sizeInBytes >= bytesPerGigabyte
+                ? $"{sizeInBytes / bytesPerGigabyte:0.##} GB"
+                : $"{sizeInBytes / bytesPerMegabyte:0.##} MB";
         }
 
         private List<string> GetRecipientsFromTextBox(string text)

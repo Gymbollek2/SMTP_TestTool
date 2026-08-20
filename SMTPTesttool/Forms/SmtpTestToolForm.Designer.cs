@@ -190,7 +190,7 @@ namespace SMTPTesttool
             lblAttachments.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
             lblAttachments.Location = new Point(20, 495);
             lblAttachments.Name = "lblAttachments";
-            lblAttachments.Size = new Size(200, 20);
+            lblAttachments.Size = new Size(400, 20);
             lblAttachments.TabIndex = 16;
             lblAttachments.Text = "Anhänge:";
             // 
