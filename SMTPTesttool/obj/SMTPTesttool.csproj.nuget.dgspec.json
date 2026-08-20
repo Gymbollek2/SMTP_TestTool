@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\SMTPTesttool.csproj": {}
+    "C:\\Users\\kaici\\source\\repos\\git\\SMTPTesttool\\SMTPTesttool\\SMTPTesttool.csproj": {}
   },
   "projects": {
-    "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\SMTPTesttool.csproj": {
+    "C:\\Users\\kaici\\source\\repos\\git\\SMTPTesttool\\SMTPTesttool\\SMTPTesttool.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\SMTPTesttool.csproj",
+        "projectUniqueName": "C:\\Users\\kaici\\source\\repos\\git\\SMTPTesttool\\SMTPTesttool\\SMTPTesttool.csproj",
         "projectName": "SMTPTesttool",
-        "projectPath": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\SMTPTesttool.csproj",
+        "projectPath": "C:\\Users\\kaici\\source\\repos\\git\\SMTPTesttool\\SMTPTesttool\\SMTPTesttool.csproj",
         "packagesPath": "C:\\Users\\kaici\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\kaici\\source\\repos\\SMTPTesttool\\SMTPTesttool\\obj\\",
+        "outputPath": "C:\\Users\\kaici\\source\\repos\\git\\SMTPTesttool\\SMTPTesttool\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
