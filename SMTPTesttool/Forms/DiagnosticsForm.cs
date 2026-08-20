@@ -30,12 +30,27 @@ namespace SMTPTesttool
         private async void BtnTestConnection_Click(object sender, EventArgs e)
         {
             btnTestConnection.Enabled = false;
-            txtOutput.Text = "Teste Verbindung...";
+            txtOutput.Text = FormatOutput(
+                "SMTP-DIAGNOSE\n\n" +
+                $"\n{_smtpSettings.Host}:{_smtpSettings.Port}\n\n" +
+                "Bitte warten...");
 
-            var (success, message, details) = await _diagnostics!.TestConnectionAsync();
-
-            txtOutput.Text = $"{message}\n\n{details}";
-            btnTestConnection.Enabled = true;
+            try
+            {
+                var (_, message, details) = await _diagnostics!.TestConnectionAsync();
+                txtOutput.Text = FormatOutput($"{message}\n\n{details}");
+            }
+            catch (Exception ex)
+            {
+                txtOutput.Text = FormatOutput(
+                    "❌ DIAGNOSEFEHLER\n\n" +
+                    $"Geprüfter Host:Port:\n{_smtpSettings.Host}:{_smtpSettings.Port}\n\n" +
+                    $"Fehlerdetails:\n{ex.Message}");
+            }
+            finally
+            {
+                btnTestConnection.Enabled = true;
+            }
         }
 
         private async void BtnClearMailbox_Click(object sender, EventArgs e)
@@ -62,6 +77,15 @@ namespace SMTPTesttool
             {
                 MessageBox.Show("Mailbox erfolgreich geleert!", "Erfolg", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
+        }
+
+        private static string FormatOutput(string text)
+        {
+            return text
+                .Replace("\r\n\r\n", "  ║  ")
+                .Replace("\n\n", "  ║  ")
+                .Replace("\r\n", "  │  ")
+                .Replace("\n", "  │  ");
         }
 
         private void BtnClose_Click(object sender, EventArgs e)
